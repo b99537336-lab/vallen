@@ -22,7 +22,7 @@ body {
     
 
 header {
-    background-color: #007BFF; /* Biru terang untuk header */
+    background-color: rgba(0,  123,  255,0.7; /* Biru terang untuk header */
     color: white;
     padding: 15px 20px;
     text-align: center;
@@ -30,7 +30,7 @@ header {
 }
 
 nav {
-    background-color: #0056b3; /* Biru yang lebih gelap untuk navigasi */
+    background-color: rgba(0,  86,  179,0.7; /* Biru yang lebih gelap untuk navigasi */
     padding: 10px 20px;
     text-align: center;
 }
@@ -53,7 +53,7 @@ nav a:hover {
     padding: 20px;
     max-width: 900px;
     margin: 20px auto;
-    background-color: white;
+    background-color: rgba(255,  255,  255,0.85;
     border-radius: 8px;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
 }
