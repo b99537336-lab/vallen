@@ -1,12 +1,25 @@
 /* style.css */
 
 body {
-    font-family: Arial, sans-serif; /* Font simple */
-    margin: 0;
-    padding: 0;
-    background-color: #f4f4f4; /* Warna latar belakang umum */
-    color: #333;
+    body {
+    /* [1] Atur foto background */
+    background-image: url('haloo33.jpg'); /* GANTI DENGAN NAMA FILE FOTO ANDA */
+    
+    /* [2] Atur agar foto menutupi seluruh layar */
+    background-size: cover;
+    
+    /* [3] Pusatkan foto */
+    background-position: center;
+    
+    /* [4] Pastikan foto tidak mengulang */
+    background-repeat: no-repeat;
+    
+    /* [5] Biarkan foto tetap di tempat saat di-scroll (opsional) */
+    background-attachment: fixed;
+    
+    /* CATATAN: Hapus properti yang mungkin mengganggu seperti background-color */
 }
+    
 
 header {
     background-color: #007BFF; /* Biru terang untuk header */
